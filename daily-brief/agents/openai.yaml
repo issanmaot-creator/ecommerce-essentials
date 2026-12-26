@@ -1,0 +1,4 @@
+interface:
+  display_name: "晨会任务简报"
+  short_description: "将匿名任务状态汇总为完成、进行中和待办数量，生成简短晨会发言"
+  default_prompt: "请用 $daily-brief 把这份匿名任务清单整理成一句晨会简报。"

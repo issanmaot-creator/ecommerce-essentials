@@ -1,0 +1,4 @@
+interface:
+  display_name: "商品图可读性"
+  short_description: "查看一张商品图的主体、背景和文字，按像素尺寸计算宽高比"
+  default_prompt: "请用 $photo-basics 看看这张商品图哪些地方看不清。"

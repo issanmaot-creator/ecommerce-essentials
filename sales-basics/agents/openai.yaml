@@ -1,0 +1,4 @@
+interface:
+  display_name: "销售额对比"
+  short_description: "用两期相同单位的销售总额，分别算出金额差和百分比变化"
+  default_prompt: "请用 $sales-basics 比较两个时期的销售总额，并报告变化率。"
